@@ -10,7 +10,7 @@
 </head>
 <body>
 <h1 align="center"> Welcome to Yesubabu Technologies Private Ltd. Best Place to upskill - New DevOps with AWS and AI Assitance Batch will start in Novemebr 2026  at 6:00 AM IST  - Regular classes will start from November - GitHub WebHook  Demo  by Bhaskar Reddy L</h1>
-<h1 align="center">Welcome to Yesu Technologies Private Ltd. Ph No: +91-9493225575, +91-9493225575,Hyderabd,,India</h1>
+<h1 align="center">Welcome to Yesubabu Technologies Private Ltd. Ph No: +91-9493225575, +91-9493225575,Hyderabd,,India</h1>
 <h1 align="center"> Yesu Technologies- Very Good Training center for DevOps with AWS,Python & AWS Solution Architect & Terraform in Bangalore India.Teaching Real Time scnerios</h1>
 <h1> Trainer Name is: Lankalapalli Yesubabu</h1>
 <hr>
