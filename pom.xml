@@ -21,8 +21,8 @@
 		<spring.version>5.1.2.RELEASE</spring.version>
 		<junit.version>4.11</junit.version>
 		<log4j.version>1.2.17</log4j.version>
-		<sonar.host.url>http://172.31.14.3:9000/</sonar.host.url>
-		<sonar.login>squ_732e9567588fb7b1577b20469631f3978a1c029f</sonar.login>
+		<sonar.host.url>http://172.31.17.133:9000/</sonar.host.url>
+		<sonar.login>squ_ba92aeb2377f7ea16ce1141894974d8cffe6ecb9</sonar.login>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
